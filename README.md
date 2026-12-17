@@ -1,6 +1,6 @@
 ## Hi, I'm Sumaksharika 👋
 
-👨‍💻 **Senior Data Engineer | 10+ years of experience**
+👨‍💻 **Senior Data Engineer | 6+ years of experience**
 
 I design and build scalable data platforms, distributed processing applications, cloud data lakes and enterprise ETL/ELT pipelines on AWS, Azure and Snowflake, across banking, healthcare, insurance, utilities and telecom.
 
